@@ -1,6 +1,6 @@
-Developed by Prerak Naik, 2024.
+Developed by Prerak Naik and Saharsh Munugani, 2024.
 
-This is a GPA Calculator developed by me, Prerak Naik, to solve the issue of no standardized GPA Calculator at my high school, for weighted and unweighted classes. It uses my school's
+This is a GPA Calculator developed by us, Prerak Naik and Saharsh Munugani, to solve the issue of no standardized GPA Calculator at our high school, for weighted and unweighted classes. It uses our school's
 grading system. 
 
 The application uses the python language, along with the modules pyautogui for mouse movement (and tooltips), customtkinter for all of the GUIs, tkinter for the messageboxes, and pillow for rendering images. 
